@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:12:26Z",
+  "updated_at": "2026-12-05T10:43:34Z",
   "sources": [
     {
       "id": "systemhalted",
@@ -7,6 +7,11 @@
       "url": "https://systemhalted.in",
       "feed_url": "https://systemhalted.in/feed",
       "items": [
+        {
+          "title": "Why Some Chemical Bonds Break First",
+          "url": "https://systemhalted.in/2026/12/04/why-some-chemical-bonds-break-first/",
+          "published": "2026-12-04T00:00:00Z"
+        },
         {
           "title": "How I Publish My Blog",
           "url": "https://systemhalted.in/2026/11/04/how-i-publish-my-blog/",
@@ -16,11 +21,6 @@
           "title": "Twenty-One Years Ago Feels Like Yesterday",
           "url": "https://systemhalted.in/2026/11/03/twenty-one-years-ago-feels-like-yesterday/",
           "published": "2026-11-03T00:00:00Z"
-        },
-        {
-          "title": "When Life Was Simple",
-          "url": "https://systemhalted.in/2026/10/29/when-life-was-simple/",
-          "published": "2026-10-29T00:00:00Z"
         }
       ]
     },
