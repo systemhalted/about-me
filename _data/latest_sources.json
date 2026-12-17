@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:28:57Z",
+  "updated_at": "2026-12-17T08:28:09Z",
   "sources": [
     {
       "id": "systemhalted",
@@ -7,6 +7,11 @@
       "url": "https://systemhalted.in",
       "feed_url": "https://systemhalted.in/feed",
       "items": [
+        {
+          "title": "[Book Review] The Black Orchid by Lauren Anne White",
+          "url": "https://systemhalted.in/2026/12/16/the-black-orchid-review/",
+          "published": "2026-12-16T00:00:00Z"
+        },
         {
           "title": "YAGNI Does Not Mean Ignoring the Future",
           "url": "https://systemhalted.in/2026/12/04/yagni/",
@@ -16,11 +21,6 @@
           "title": "Why Some Chemical Bonds Break First",
           "url": "https://systemhalted.in/2026/12/04/why-some-chemical-bonds-break-first/",
           "published": "2026-12-04T00:00:00Z"
-        },
-        {
-          "title": "How I Publish My Blog",
-          "url": "https://systemhalted.in/2026/11/04/how-i-publish-my-blog/",
-          "published": "2026-11-04T00:00:00Z"
         }
       ]
     },
