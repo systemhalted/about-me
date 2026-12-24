@@ -1,4 +1,4 @@
-window.substackDocsUpdatedAt = "2026-12-23T08:48:53Z";
+window.substackDocsUpdatedAt = "2026-12-24T08:53:31Z";
 window.substackDocs = [
   {
     "id": "substack-https://palakmathur.substack.com/p/bcb",
