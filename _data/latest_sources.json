@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:38:44Z",
+  "updated_at": "2026-12-30T09:21:49Z",
   "sources": [
     {
       "id": "systemhalted",
@@ -8,6 +8,11 @@
       "feed_url": "https://systemhalted.in/feed",
       "items": [
         {
+          "title": "From Cotton to Data: What History Can Teach Us About AI",
+          "url": "https://systemhalted.in/2026/12/30/from-cotton-to-data/",
+          "published": "2026-12-30T00:00:00Z"
+        },
+        {
           "title": "[Book Review] The Black Orchid by Lauren Anne White",
           "url": "https://systemhalted.in/2026/12/16/the-black-orchid-review/",
           "published": "2026-12-16T00:00:00Z"
@@ -15,11 +20,6 @@
         {
           "title": "YAGNI Does Not Mean Ignoring the Future",
           "url": "https://systemhalted.in/2026/12/04/yagni/",
-          "published": "2026-12-04T00:00:00Z"
-        },
-        {
-          "title": "Why Some Chemical Bonds Break First",
-          "url": "https://systemhalted.in/2026/12/04/why-some-chemical-bonds-break-first/",
           "published": "2026-12-04T00:00:00Z"
         }
       ]
